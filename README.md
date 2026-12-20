@@ -2,7 +2,7 @@
 
 # Hi there, I'm Elsayed Mohamed 👋
 
-## Senior AI Engineer | GenAI & LLMs | Computer Vision | Medical & Multimodal AI
+## Senior AI Engineer | Generative AI · LLM & VLM Fine-Tuning · Agentic AI · AI Governance · Voice AI · Computer Vision
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elsayed-mohamed-603509142/)
 [![Medium](https://img.shields.io/badge/Medium-Read%20Articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@elsayed_mohamed)
@@ -22,15 +22,15 @@
 
 ### 🚀 About Me
 
-I'm a **Senior AI Engineer** with **6+ years of experience** building **production AI systems** across **medical imaging**, **computer vision**, **generative AI**, and **multimodal applications**.
+I'm a **Senior AI Engineer** with **6+ years of experience** shipping **production AI** across **generative AI**, **machine learning & deep learning**, **computer vision**, **voice AI** and **medical imaging**. Today I build **sovereign, governed Generative AI** for government: agentic systems and multimodal AI (vision and voice) that run fully on-premise — permissioned, auditable and with a human in the loop.
 
 I focus on the full lifecycle — from problem definition and architecture, through model selection and on-premise deployment — turning ambiguous problems into reliable, cost-efficient AI platforms that reach real users.
 
-- 🧭 **Currently**: **Senior AI Engineer** at the **Abu Dhabi Executive Office (ADEO)**, delivering strategic AI programs end-to-end
+- 🧭 **Currently**: **Senior AI Engineer** at the **Abu Dhabi Executive Office (ADEO)**, building Generative AI and agentic solutions for government
 - 🏥 **Previously**: Led the AI team at **PaxeraHealth**, owning the technical direction of medical GenAI and computer-vision products
 - 🎓 **BSc. Electronics & Communications Engineering** (2021)
 - 📍 **Location**: Abu Dhabi, UAE
-- 🔧 **Focus**: AI Platforms & Infrastructure, Agentic Systems, VLMs, 3D Medical Segmentation, RAG & GraphRAG, Voice AI
+- 🔧 **Focus**: LLM & VLM Fine-Tuning, Agentic AI & Harness Engineering, Hybrid RAG, AI Governance & LLM Security, Real-Time Voice AI, Computer Vision, On-Prem AI Infrastructure
 - 🔬 **Research**: WiFi Sensing (CSI), Deep Learning, Edge AI
 
 ---
@@ -39,12 +39,13 @@ I focus on the full lifecycle — from problem definition and architecture, thro
 
 | Company | Role | Duration | Focus |
 |---------|------|----------|-------|
-| **Abu Dhabi Executive Office (ADEO)** | **Senior AI Engineer** | Mar 2026 - Present | GenAI Platforms, Voice AI, Computer Vision, AI Enablement |
+| **Abu Dhabi Executive Office (ADEO)** | **Senior AI Engineer** | Mar 2026 - Present | Generative AI, LLM & VLM Fine-Tuning, Multi-Agent Platforms, Voice AI, AI Governance |
 | **PaxeraHealth** | **AI Team Lead** | Nov 2023 - Feb 2026 | Medical GenAI, 3D Segmentation, RAG & VLMs, MLOps, On-Prem AI Infra |
 | **DevisionX** | **Senior CV Engineer** | Mar 2023 - Oct 2024 | AutoML Pipelines, SAM Integration, Vision Transformers |
 | **PassApp** | **Computer Vision Engineer** | Jun 2022 - Feb 2023 | Face Matching, LPR, Mobile Edge Deployment |
 | **Pxivision** | **Co-founder / ML Engineer** | Jan 2021 - Sep 2023 | Custom OCR & Access-Control Solutions |
 | **DevisionX** | **CV Engineer** | Jul 2020 - Nov 2020 | Object Detection (YOLO), Early AutoML Research |
+| **Digified** | **ML Engineer** | Jul 2019 - Nov 2019 | Arabic OCR, Digital Identity / eKYC |
 
 ---
 
@@ -58,12 +59,17 @@ I focus on the full lifecycle — from problem definition and architecture, thro
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white)
 
 #### **GenAI & LLM Stack**
-- **LLMs & VLMs**: Llama 3, Qwen, Mixtral, Phi, MedGemma, PaliGemma, Florence-2
+- **LLMs & VLMs**: Llama 3, Qwen / Qwen-VL, Mixtral, Phi, Gemma, MedGemma, PaliGemma, Florence-2
 - **Serving & Inference**: vLLM, SGLang, llama.cpp, Ollama
 - **Fine-tuning**: LLaMA-Factory, Unsloth, PEFT/LoRA
-- **Audio / ASR**: Whisper, Parakeet, speech-to-speech pipelines
+- **Voice & Speech**: real-time voice-to-voice agents, streaming STT/TTS; Whisper, Parakeet, Cohere Transcribe, Qwen3-TTS; CPU optimisation (int8 quantisation, speculative decoding)
 - **Vector & Graph DBs**: FAISS, Chroma, Pinecone; Neo4j (knowledge graphs, GraphRAG)
-- **Agents & RAG**: Agent harnessing (routing, tool-calling, guardrails, multi-agent orchestration); CrewAI, LangChain, LlamaIndex; RAG & GraphRAG
+- **Agents & RAG**: Agent harnessing (routing, tool-calling, guardrails, multi-agent orchestration, tracing & evals); MCP servers with scoped permissions; LangGraph, LangChain, LlamaIndex, CrewAI; hybrid RAG & GraphRAG
+
+#### **AI Governance & Security**
+- **Responsible AI**: human-in-the-loop design, audit trails, data residency & sovereignty, model-adoption gates
+- **LLM Security**: prompt injection, data leakage and tool misuse (OWASP Top 10 for LLM Apps)
+- **Frameworks**: UAE AI Charter, UAE PDPL, EU AI Act (risk tiers)
 
 #### **Computer Vision**
 ![YOLO](https://img.shields.io/badge/YOLO%20v3--v11-00FFFF?style=flat-square&logo=yolo&logoColor=black)
@@ -104,6 +110,8 @@ I write about advanced AI implementation on Medium.
 
 [![Medium](https://img.shields.io/badge/Follow%20on-Medium-black?style=flat&logo=medium&logoColor=white)](https://medium.com/@elsayed_mohamed)
 
+* 🗣️ **[Running a 2-Billion-Parameter Arabic ASR Model on a CPU, 33× Faster](https://medium.com/@elsayed_mohamed)**
+    * *158.5 s → 4.8 s with int8 quantisation and a CTC speculative-decoding draft head, at a 0.04-point WER cost.*
 * 🏥 **[Fine-Tuning MedGemma 4B on Free Colab](https://medium.com/@elsayed_mohamed)**
     * *Guide to fine-tuning Google's medical VLM for specialized diagnostic tasks.*
 * 🎯 **[Florence-2 VLM Fine-tuning on Custom Dataset](https://medium.com/@elsayed_mohamed)**
@@ -121,17 +129,17 @@ I write about advanced AI implementation on Medium.
 > My public repositories showcase **research experiments**, **open-source contributions**, and **educational tutorials**.
 
 **Selected Work (high-level):**
-* **AI Recruitment Platform:** End-to-end hiring pipeline — from CV ingestion to AI-assisted video-interview analysis and evidence-based candidate comparison.
-* **Voice-to-Voice Screening Agent:** Near-real-time interview agent with a routed multi-agent design and guardrails, built on self-hosted LLMs served on H200 GPUs.
+* **Government Generative AI:** Multi-agent platforms, real-time voice agents and video perception, fully self-hosted and on-premise.
+* **Medical VLMs:** Fine-tuned medical VLMs for chest X-ray QA and radiology report generation.
 * **Medical 3D Segmentation:** Production APIs for multi-organ and tumor segmentation with optimized low-latency inference.
-* **EraBot:** Agentic RAG + VLM assistant for clinical/radiology workflows.
+* **Agentic RAG for healthcare:** RAG + VLM assistant for clinical/radiology workflows with guardrails and hybrid retrieval.
 * **AutoML Vision Platform:** Automated computer-vision model training and annotation tooling.
 
 ---
 
 <div align="center">
   <h3>🤝 Let's Connect!</h3>
-  <p>Open to collaborations on Medical AI, LLMs, Computer Vision, and AI Platforms.</p>
+  <p>Open to collaborations on Generative AI, LLM & VLM fine-tuning, agentic systems, voice AI and computer vision.</p>
 
   <a href="https://www.linkedin.com/in/elsayed-mohamed-603509142/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
